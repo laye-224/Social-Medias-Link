@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+.attribution {
+   font-size: 11px;
+    text-align: center; 
+}
+
+.attribution a { 
+  color: hsl(228, 45%, 44%); 
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+  background-color: hsl(0, 0%, 8%);
+  color: hsl(0, 0%, 100%);
+  font-size: 14px;
+  text-align: center;
+}
+
+.container {
+  background-color: hsl(0, 0%, 12%);
+  width: 90%;
+  max-width: 450px;
+  margin: 50px auto;
+  border-radius: 15px;
+  text-align: center;
+  padding: 25px;
+}
+
+img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+    
+}
+
+h1 {
+  font-size: 22px;
+  margin: 10px 0 5px 0;
+}
+.location {
+  color: hsl(75, 94%, 57%);
+  font-size: 14px;
+  margin-top: 0;
+  margin-bottom: 25px;
+}
+p {
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 0 0 25px 0;
+  color: hsl(0, 0%, 100%);
+}
+
+.social-links {
+  text-align: center; 
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.link h2 {
+  
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 14px;
+  background-color: hsl(0, 0%, 20%);
+  cursor: pointer;
+  text-align: center;
+  
+}
+
+.link a {
+  text-decoration: none;
+  color: hsl(0, 0%, 100%);
+  
+}
+
+.link h2:hover {
+  background-color: hsl(75, 94%, 57%);
+  transition: background-color 0.3s ease;
+  
+}
+
+.link h2:active {
+  background-color: hsl(75, 15%, 36%);
+}
+
+@media (max-width: 375px) {
+  .container {
+  background-color: hsl(0, 0%, 12%);
+  width: 75%;
+  max-width: 250px;
+  margin: 25px auto;
+  border-radius: 7.5px;
+  text-align: center;
+  padding: 12px;
+}
+
+.social-links {
+  text-align: center; 
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 25px;
+ 
+}
+
+}
+  
